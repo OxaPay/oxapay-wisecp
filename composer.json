@@ -1,0 +1,21 @@
+{
+    "name": "oxapay/wisecp",
+    "description": "oxapay payment gateway for wisecp",
+    "type": "php",
+    "require": {
+        "php": ">=5.6"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Oxapay\\Wisecp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Davidoxapay",
+            "email": "Davidoxapay@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
